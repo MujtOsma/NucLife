@@ -20,4 +20,3 @@ inline void sendNucLife(float air, float solution, float humidity,
     }
     if (!first) Serial.println('}');
 }
-

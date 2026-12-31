@@ -43,4 +43,3 @@ Select Simulation for practice or Arduino USB for experiment records. The thickn
 The earliest reading at a point is its baseline. Loss equals baseline minus latest thickness. Percentage loss is loss divided by baseline times 100. The annualized rate equals positive loss times 365.25 divided by elapsed days. Interpret the rate alongside instrument uncertainty and repeatability. It assumes constant loss over the observed interval.
 
 Experiment readings are stored in `data/nuclife.sqlite3`. Practice measurements use `data/simulation.sqlite3`. Keep a single writer for the experiment and back up the database after stopping the app. The project ignores the databases, local Python environment and credentials in Git.
-

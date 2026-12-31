@@ -205,4 +205,3 @@ if view == "Metal sheet":
     metal()
 else:
     instruments()
-

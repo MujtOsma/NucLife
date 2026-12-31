@@ -154,4 +154,3 @@ def thickness_history(demo):
                             for day, mm in enumerate([3, 2.99, 2.98, 2.96, 2.95, 2.93, 2.92,
                                                       2.90, 2.88, 2.87, 2.86, 2.84, 2.83, 2.81, 2.80])])
         return db.execute("SELECT * FROM thickness ORDER BY recorded").fetchall()
-

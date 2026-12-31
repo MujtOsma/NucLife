@@ -7,4 +7,3 @@ if not exist ".venv\Scripts\python.exe" (
 )
 echo. | ".venv\Scripts\python.exe" -m streamlit run app.py --server.headless false
 if errorlevel 1 pause
-
