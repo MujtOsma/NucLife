@@ -1,0 +1,10 @@
+.venv/
+.uv/
+.uv.zip
+.python/
+__pycache__/
+data/
+.env
+.streamlit/secrets.toml
+*.log
+

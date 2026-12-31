@@ -1,0 +1,43 @@
+header[data-testid="stHeader"] {background: transparent; height: 0;}
+.stMainBlockContainer {max-width: 1500px; padding: 1.7rem 3vw 2.5rem;}
+[class*="st-key-reading-"], [class*="st-key-chart-"] {
+  background: white; border-radius: 12px;
+}
+[data-testid="stLayoutWrapper"] [data-testid="stVerticalBlock"] {gap: .7rem;}
+[data-testid="stSegmentedControl"] button {font-size: .78rem; min-height: 1.65rem;}
+[data-testid="stSegmentedControl"] button p {font-size: .78rem;}
+[data-testid="stMetricValue"] {font-variant-numeric: tabular-nums;}
+.brand {display: flex; gap: 13px; align-items: center; font-size: 1.65rem; font-weight: 720;
+        letter-spacing: -.05em; color: #113541;}
+.mark {display: flex; align-items: center; justify-content: center; gap: 3px;
+       background: #007d79; width: 39px; height: 39px; border-radius: 11px;}
+.mark i {display: block; width: 4px; border-radius: 5px; background: white;}
+.mark i:nth-child(1) {height: 11px;}
+.mark i:nth-child(2) {height: 23px;}
+.mark i:nth-child(3) {height: 16px;}
+.mark i:nth-child(4) {height: 8px;}
+.status {font-size: .86rem; color: #506871; display: flex; gap: 9px; align-items: center;
+         flex-wrap: wrap; padding: 4px 0;}
+.badge {border-radius: 7px; font-weight: 650; background: #d8efea; color: #006e64;
+        padding: 4px 10px;}
+.demo {background: #ffedc7; color: #875613;}
+.label {font-weight: 600; font-size: .95rem; letter-spacing: -.02em;}
+.readout {display: flex; flex-direction: column; justify-content: space-between;
+          min-height: 133px; padding: 2px;}
+.number {font-size: clamp(1.75rem, 2.7vw, 2.7rem); letter-spacing: -.06em;
+         font-weight: 600; line-height: 1.3; font-variant-numeric: tabular-nums;}
+.unit {font-size: 1rem; font-weight: 500; color: #60767e; letter-spacing: 0;}
+.note {font-size: .8rem; color: #60767e;}
+.gauge {width: min(100%, 250px); margin: 16px auto 0; text-align: center;}
+.arc {position: relative; aspect-ratio: 2; overflow: hidden;}
+.ring {position: absolute; inset: 0; aspect-ratio: 1; border-radius: 50%;
+       background: conic-gradient(from 270deg, var(--color) var(--angle), #e8eff1 0);
+       mask: radial-gradient(closest-side, transparent 84%, black 85%);}
+.arc .number {position: absolute; left: 0; right: 0; bottom: 1%;}
+.limits {display: flex; justify-content: space-between; font-size: .8rem; color: #60767e;}
+@media (max-width: 900px) {
+  .stMainBlockContainer {padding: 1.5rem 1rem;}
+  .number {font-size: 1.8rem;}
+  .unit {font-size: .9rem;}
+}
+
